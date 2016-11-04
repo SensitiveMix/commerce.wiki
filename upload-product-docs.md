@@ -58,10 +58,10 @@
 ## 产品内容描述
 ### 产品图片
 * 后端样式
-![产品多图片上传](https://dn-shimo-image.qbox.me/cDpDCQxMPwQPe7ZO/image.png!thumbnail)
+![产品多图片上传](https://dn-shimo-image.qbox.me/Eg7RoRWKNNotQeYP/image.png!thumbnail)
 
 * 前端效果：
- ![前端效果](https://dn-shimo-image.qbox.me/XHUUp8WaTscqu5v3/image.png!thumbnail)
+ ![前端效果](https://dn-shimo-image.qbox.me/hLZWobVKM8k6YVid/image.png!thumbnail)
 
 
 ### 视频上传（待定）
