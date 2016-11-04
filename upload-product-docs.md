@@ -23,7 +23,7 @@
  * [借鉴淘宝商家后台](https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483)
 
 ![宝贝销售规格](https://dn-shimo-image.qbox.me/JOYDGKec39YKHXJB/image.png!thumbnail)
-* ### 产品规格（添加remark）
+* ### 产品规格(添加remark)
 
 ![remark备注](https://dn-shimo-image.qbox.me/AymWIFiKZuAKj9c1/image.png!thumbnail)
 
