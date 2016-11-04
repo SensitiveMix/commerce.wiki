@@ -30,26 +30,26 @@
 ## 产品的销售信息
 
 * ### 产品的计量单位
-* ![销售信息](https://dn-shimo-image.qbox.me/Kn8rCPedldILeeOa/image.png!thumbnail)
+![销售信息](https://dn-shimo-image.qbox.me/Kn8rCPedldILeeOa/image.png!thumbnail)
 
 * ### 产品状态
-* 黄色(库存待确认，黄色的感叹号), 
-* 绿色(库存确认可以采购，后台输入供应商信息),
-* 红色(停产) 
+ * 黄色(库存待确认，黄色的感叹号), 
+ * 绿色(库存确认可以采购，后台输入供应商信息),
+ * 红色(停产) 
 > 产品状态后面两个input框，第一个框点击弹出三种颜色，后面有个框是备注
 * ![产品状态](https://dn-shimo-image.qbox.me/Kn8rCPedldILeeOa/image.png!thumbnail)
 
 * ### 产品备货期
-* 绿色默认2天,
-* 黄色默认3天.（默认值，点击修改）
+ * 绿色默认2天,
+ * 黄色默认3天.（默认值，点击修改）
 >  产品状态后面两个input框，第一个框点击弹出三种颜色，后面有个框是备注，有个与上面不同的是点击绿色，后面remark 默认两天，黄色三天（天数可以修改）
 
 ![备货期](https://dn-shimo-image.qbox.me/uKFIZpdSPtMfcr07/image.png!thumbnail)
 
 * ### 产品价格（待定先不做）
-* VIP价格(VIP客户价格),
-* 普通价格(普通状态默认增加0.50美金), 
-* 市场价格可以默认增加100%的价格显示. (特别注意, 如果这里有多个型号（6，6S）的, 需要都显示出来, 有的型号的价格是相对贵点的, 需要修改, 你可以看到MINI的这个显示+4.41美金.)（多个颜色显示不同价格）
+ * VIP价格(VIP客户价格),
+ * 普通价格(普通状态默认增加0.50美金), 
+ * 市场价格可以默认增加100%的价格显示. (特别注意, 如果这里有多个型号（6，6S）的, 需要都显示出来, 有的型号的价格是相对贵点的, 需要修改, 你可以看到MINI的这个显示+4.41美金.)（多个颜色显示不同价格）
 
 ![产品价格](https://dn-shimo-image.qbox.me/I2frLocaoXMJaLNr/image.png!thumbnail)
 
@@ -57,10 +57,10 @@
 
 ## 产品内容描述
 * ### 产品图片
-* 后端样式
+ * 后端样式
 ![产品多图片上传](https://dn-shimo-image.qbox.me/Eg7RoRWKNNotQeYP/image.png!thumbnail)
 
-* 前端效果：
+ * 前端效果：
  ![前端效果](https://dn-shimo-image.qbox.me/hLZWobVKM8k6YVid/image.png!thumbnail)
 
 
