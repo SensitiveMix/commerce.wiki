@@ -13,7 +13,7 @@
 ![基本规范多字段](https://dn-shimo-image.qbox.me/4iB1WhY4ECgoERQs/image.png!thumbnail)
 
 ### 2.3  产品的销售规格，
-* [借鉴淘宝商家后台]（https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483）
+* [借鉴淘宝商家后台](https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483)
 
 ![宝贝销售规格](https://dn-shimo-image.qbox.me/JOYDGKec39YKHXJB/image.png!thumbnail)
 ### 2.4 产品规格（添加remark）
@@ -46,7 +46,7 @@ VIP价格(VIP客户价格),
 
 3.5 产品的促销价格，产品的促销日期（适用于普通价格和VIP价格，在进行促销的时候，市场价格就不在前台展示了）
 
-4  产品内容描述
+## _4  产品内容描述_
 4.1 产品图片
 * 后端样式
 ![产品多图片上传](https://dn-shimo-image.qbox.me/cDpDCQxMPwQPe7ZO/image.png!thumbnail)
@@ -57,9 +57,9 @@ VIP价格(VIP客户价格),
 4.2 视频上传（待定）
 ![视频上传](https://dn-shimo-image.qbox.me/yfiiHcYRGjcYX08N/image.png!thumbnail)
 
-**## 5 设置**
+## **5 设置**
 
-**## 6 发布产品**
+## **6 发布产品**
 
 
 参考网站：
