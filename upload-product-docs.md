@@ -24,7 +24,7 @@
 
 ![宝贝销售规格](https://dn-shimo-image.qbox.me/JOYDGKec39YKHXJB/image.png!thumbnail)
 * ### 产品规格
- *添加remark
+  * 添加remark
 
 ![remark备注](https://dn-shimo-image.qbox.me/AymWIFiKZuAKj9c1/image.png!thumbnail)
 
