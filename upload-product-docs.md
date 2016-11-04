@@ -14,7 +14,8 @@
 ## 产品的基本信息
 
 ### 产品的表格，关键词（搜索引擎需要用到关键词）
- ![表格](https://dn-shimo-image.qbox.me/3klt5zJ8xPc3qUcV/image.png!thumbnail)
+ ![表格](https://dn-shimo-image.qbox.me/cSGKH9PwE5gVGxNP/image.png!thumbnail)
+ ![关键词](https://dn-shimo-image.qbox.me/C2M3l8v4QjclyPgO/image.png!thumbnail)
 
 ### 产品的基本规范：
  ![基本规范多字段](https://dn-shimo-image.qbox.me/4iB1WhY4ECgoERQs/image.png!thumbnail)
