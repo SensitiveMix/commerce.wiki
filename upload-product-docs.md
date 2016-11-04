@@ -23,7 +23,7 @@
  * [借鉴淘宝商家后台](https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483)
 
 ![宝贝销售规格](https://dn-shimo-image.qbox.me/JOYDGKec39YKHXJB/image.png!thumbnail)
-* ### 产品规格
+* 产品规格
   * 添加remark
 
 ![remark备注](https://dn-shimo-image.qbox.me/AymWIFiKZuAKj9c1/image.png!thumbnail)
@@ -47,7 +47,7 @@
 
 ![备货期](https://dn-shimo-image.qbox.me/uKFIZpdSPtMfcr07/image.png!thumbnail)
 
-* ### 产品价格(待定先不做)
+* 产品价格(待定先不做)
  * VIP价格(VIP客户价格),
  * 普通价格(普通状态默认增加0.50美金), 
  * 市场价格可以默认增加100%的价格显示. (特别注意, 如果这里有多个型号（6，6S）的, 需要都显示出来, 有的型号的价格是相对贵点的, 需要修改, 你可以看到MINI的这个显示+4.41美金.)（多个颜色显示不同价格）
