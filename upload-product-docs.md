@@ -1,24 +1,23 @@
 
-1    上传页面头部
+## 上传页面头部
 
 备注：当前选择的产品规格，可以是一个或者多个，点击返回类目返回选择类目页面
 
-2    产品的基本信息
-2.1 产品的表格，关键词（搜索引擎需要用到关键词）
+## 产品的基本信息
+### 2.1 产品的表格，关键词（搜索引擎需要用到关键词）
 
-2.2产品的基本规范：
+### 2.2产品的基本规范：
 
-2.3  产品的销售规格，https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483（可以借鉴淘宝商家后台）
+### 2.3  产品的销售规格，https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483（可以借鉴淘宝商家后台）
 
-
-   2.4 产品规格（添加remark）
-
+### 2.4 产品规格（添加remark）
 
 
-3    产品的销售信息
-3.1  产品的计量单位
 
-3.2  产品状态
+## 产品的销售信息
+### 3.1  产品的计量单位
+
+### 3.2  产品状态
 黄色(库存待确认，黄色的感叹号), 
 绿色(库存确认可以采购，后台输入供应商信息),
  红色(停产) 
@@ -54,7 +53,8 @@ VIP价格(VIP客户价格),
 
 
 参考网站：
-http://seller.dhgate.com/syi/edit.do?jsversion=20161031&cssversion=20161031&inp_catepubid=009006003（dhgate卖家后台）
+* [dhgate卖家后台](http://seller.dhgate.com/syi/edit.do?jsversion=20161031&cssversion=20161031&inp_catepubid=009006003)
+
 https://upload.taobao.com/auction/container/publish.htm?catId=150704&itemId=541204159051&draftId=1879664376_1478180662887_5637614643772483（淘宝卖家后台）
 http://www.miniinthebox.com/tough-armor-case-for-iphone-5-5s-assorted-colors_p4579614.html（mini前台产品页面）
 
