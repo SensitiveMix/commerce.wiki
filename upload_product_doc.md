@@ -32,7 +32,7 @@
 ## 产品的销售信息
 
 * ### 产品的计量单位
-![销售信息](https://dn-shimo-image.qbox.me/Kn8rCPedldILeeOa/image.png!thumbnail)
+
 
 * ### 产品状态
  * 黄色(库存待确认，黄色的感叹号), 
