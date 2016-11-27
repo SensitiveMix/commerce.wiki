@@ -69,8 +69,7 @@
 * ### 视频上传（待定）
 
 
-## 设置运费
-![](https://dn-shimo-image.qbox.me/yfiiHcYRGjcYX08N/image.png!thumbnail)
+## 设置运费(运费模块开发文档)
 
 ## 发布产品
 
