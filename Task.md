@@ -1,10 +1,9 @@
 
- ## > _产品详情页面传递类目修改_
+ ##  _产品详情页面传递类目修改_
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 
-- []
 改进描述：
 ```bash
 现在来说, 返回修改类目, 进入修改类目页面原来的旧类目清空了, 是进行修改, 
@@ -16,7 +15,7 @@
 在前一个页面保存类目的时候，前端存入cookie，在产品详情页面，所有已经填入的值（如果我现在返回去修改类目，再进去详情页此时里面内容是刷新的，如果可以的话可以存入cookie，或者加上类似于history.go(-1)这种方式，让产品详情页面记住刚刚填入的值）
 ```
 
- > _产品详情页面产品描述修改_
+ ##  _产品详情页面产品描述修改_
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/2.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
@@ -28,7 +27,7 @@
 
 
 
- > _产品详情页面产品属性表格修改_
+ ##  _产品详情页面产品属性表格修改_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/3.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -44,7 +43,7 @@
 ```
 
 
- > _产品详情页面供应商修改_
+ ##  _产品详情页面供应商修改_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/4.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 ![](https://bytebucket.org/wechatpla/master/wiki/image/5.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
@@ -56,7 +55,7 @@
 
 
 
- > _产品详情页面产品图片修改_
+ ##  _产品详情页面产品图片修改_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/6.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -82,7 +81,7 @@
 
 
 
- >  _运费模板页面添加_
+ ##   _运费模板页面添加_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/8.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -96,7 +95,7 @@
 ```
 
 
- > _运费模板页面修改（小包）_
+ ##  _运费模板页面修改（小包）_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/9.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -117,7 +116,7 @@
 ```
 
 
- > _运费模板页面修改（特快，普快））_
+ ##  _运费模板页面修改（特快，普快））_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/10.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -127,7 +126,7 @@
 
 
 
- > _产品详情页试算修改_
+ ##  _产品详情页试算修改_
 ![](https://bytebucket.org/wechatpla/master/wiki/image/11.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
