@@ -1,10 +1,10 @@
 
-* [] TEST
-
  > _产品详情页面_
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
+
+- []
 改进描述：
 ```bash
 现在来说, 返回修改类目, 进入修改类目页面原来的旧类目清空了, 是进行修改, 
