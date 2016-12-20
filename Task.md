@@ -1,7 +1,8 @@
 # 阶段性需要完善的功能点
 
 * production-detail页面
-<img src="./img/1.png">
+
+![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -14,7 +15,7 @@
 ```
 
 *  production-detail页面
-<img src="../img/2.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/2.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ``` bash
@@ -24,7 +25,7 @@
 
 
 *  production-detail页面
-<img src="../img/3.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/3.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -40,8 +41,8 @@
 
 
 *  production-detail页面
-<img src="../img/4.png">
-<img src="../img/5.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/4.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
+![](https://bytebucket.org/wechatpla/master/wiki/image/5.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -50,7 +51,7 @@
 
 
 *  production-detail页面
-<img src="../img/6.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/6.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -64,7 +65,7 @@
 
 
 *  production-detail页面
-<img src="../img/7.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/7.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -74,7 +75,7 @@
 
 
 *  production-detail页面
-<img src="../img/8.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/8.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -88,7 +89,7 @@
 
 
 *  production-detail页面（小包）
-<img src="../img/9.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/9.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -109,7 +110,7 @@
 
 
 *  production-detail页面（特快，普快）
-<img src="../img/10.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/10.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
@@ -117,7 +118,7 @@
 ```
 
 *  production-detail页面
-<img src="../img/11.png">
+![](https://bytebucket.org/wechatpla/master/wiki/image/11.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
 ```bash
