@@ -1,6 +1,6 @@
 # 阶段性需要完善的功能点
 
-* production-detail页面
+## production-detail页面
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
@@ -14,7 +14,7 @@
 在前一个页面保存类目的时候，前端存入cookie，在产品详情页面，所有已经填入的值（如果我现在返回去修改类目，再进去详情页此时里面内容是刷新的，如果可以的话可以存入cookie，或者加上类似于history.go(-1)这种方式，让产品详情页面记住刚刚填入的值）
 ```
 
-*  production-detail页面
+## production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/2.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -24,7 +24,7 @@
 ```
 
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/3.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -40,7 +40,7 @@
 ```
 
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/4.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 ![](https://bytebucket.org/wechatpla/master/wiki/image/5.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
@@ -50,7 +50,7 @@
 ```
 
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/6.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -64,7 +64,7 @@
 ```
 
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/7.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -74,7 +74,7 @@
 
 
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/8.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -88,7 +88,7 @@
 ```
 
 
-*  production-detail页面（小包）
+##  production-detail页面（小包）
 ![](https://bytebucket.org/wechatpla/master/wiki/image/9.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -109,7 +109,7 @@
 ```
 
 
-*  production-detail页面（特快，普快）
+##  production-detail页面（特快，普快）
 ![](https://bytebucket.org/wechatpla/master/wiki/image/10.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
@@ -117,7 +117,7 @@
 物流类设置左图. 关于标准编辑页面的补充. 里面有进入页面可以看到运费数据: 原始数据, 编辑数据. 原始数据就是程序员本身录入的, 编辑数据是我这边可以进行修改. 另外发往的国家, 我可以进行勾选, 无论是在原始数据还是编辑数据里, 我都可以选择哪些国家需要寄往或者不寄往.
 ```
 
-*  production-detail页面
+##  production-detail页面
 ![](https://bytebucket.org/wechatpla/master/wiki/image/11.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
