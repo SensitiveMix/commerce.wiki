@@ -1,6 +1,6 @@
 # 阶段性需要完善的功能点
 
-> 产品详情页面
+> _产品详情页面_
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
@@ -15,7 +15,8 @@
 在前一个页面保存类目的时候，前端存入cookie，在产品详情页面，所有已经填入的值（如果我现在返回去修改类目，再进去详情页此时里面内容是刷新的，如果可以的话可以存入cookie，或者加上类似于history.go(-1)这种方式，让产品详情页面记住刚刚填入的值）
 ```
 
-## 2
+> _产品详情页面_
+
 ![](https://bytebucket.org/wechatpla/master/wiki/image/2.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
