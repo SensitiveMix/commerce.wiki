@@ -1,5 +1,5 @@
 
- ##  产品详情页面传递类目修改
+##  产品详情页面传递类目修改
 
 ![](https://bytebucket.org/wechatpla/master/wiki/image/1.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
