@@ -289,8 +289,9 @@ Return Render Page:
 ```
 
 ## 修改产品增量价格
+
+> Create delta price:
 ```bash
-Create delta price:
 END PONIT: curl -x POST /delta-price
 
 payload:{
@@ -324,9 +325,8 @@ Internal Server Error
 }
 ```
 
-
+> Update delta price:
 ```bash
-Update delta price:
 END PONIT: curl -x PUT /delta-price 
 ```
 payload:{
