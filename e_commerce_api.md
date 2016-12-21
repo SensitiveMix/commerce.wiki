@@ -7,6 +7,7 @@
 - [首页最热标签接口](#首页最热标签接口)
 - [保存为新增类目接口](#保存为新增类目接口)
 - [上传产品页面接口](#点击上传产品页面上部导航栏接口)
+- [修改产品增量价格](#修改产品增量价格)
 
 
 ## 前台轮播api
@@ -287,5 +288,75 @@ Return Render Page:
 }
 ```
 
+## 修改产品增量价格
+```bash
+Create delta price:
+END PONIT: curl -x POST /delta-price
+
+payload:{
+     "delta_price":10,
+     "update_time":1741314181
+}
+```
+### Resonse Success:
+```bash
+{
+  "succeed": true,
+  "msg": "success"
+}
+```
+
+### Resonse Fail:
+
+Invalid Param Request
+```bash
+{
+  "succeed": false,
+  "msg": "Invalid Param Request"
+}
+```
+
+Internal Server Error
+```bash
+{
+  "succeed": false,
+  "msg": "Internal Server Error"
+}
+```
 
 
+```bash
+Update delta price:
+END PONIT: curl -x PUT /delta-price 
+```
+payload:{
+     "id":"585a9be4980dfc787af86eb0",
+     "delta_price":10,
+     "update_time":1741314181
+}
+```
+### Resonse Success:
+```bash
+{
+  "succeed": true,
+  "msg": "success"
+}
+```
+
+### Resonse Fail:
+
+Invalid Param Request
+```bash
+{
+  "succeed": false,
+  "msg": "Invalid Param Request"
+}
+```
+
+Internal Server Error
+```bash
+{
+  "succeed": false,
+  "msg": "Internal Server Error"
+}
+```
