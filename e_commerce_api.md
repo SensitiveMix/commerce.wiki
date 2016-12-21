@@ -290,6 +290,12 @@ Return Render Page:
 
 ## 修改产品增量价格
 
+ HTTP状态码 | 状态值
+ ------|-------------
+ 200   | 保存类目成功
+ 401   | 缺失(未找到)参数,保存失败
+ 500   | 服务器错误
+
 ##  Create delta price
 ```bash
 END PONIT: curl -x POST /delta-price
