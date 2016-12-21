@@ -115,7 +115,7 @@
 ```
 
 
-##  运费模板页面修改（特快，普快））
+##  运费模板页面修改（特快，普快）
 ![](https://bytebucket.org/wechatpla/master/wiki/image/10.png?rev=605b19b9c32057bb07806cedf3595f902c5ec587)
 
 改进描述：
