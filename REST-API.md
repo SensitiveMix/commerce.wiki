@@ -506,7 +506,7 @@ Internal Server Error
 
  Options:
 
-  - `请求路径` : '/admin/country'
+  - `请求路径` : /admin/country
   - `请求方法`  : GET
   - `请求参数`  type /status
   - `状态` status（true）代表已经被添加，false代表未被添加过
@@ -574,7 +574,7 @@ EM：
 
 Options:
 
-  - `请求路径` : '/admin/country'
+  - `请求路径` : /admin/country
   - `请求方法`  : PUT
   - `请求参数`  type /code
   - `请求类型` （小包:parcel 普快：ordinary 特快：express）
