@@ -366,3 +366,138 @@ Internal Server Error
   "msg": "Internal Server Error"
 }
 ```
+
+## 添加运费模板接口
+    * `method`:POST
+    * `Type`:'JSON(Application/JSON)'
+    * `Body`
+### 小包
+    ```bash
+    {
+    "type": "Parcel",               //小包
+    "country": ["china","America"],
+    "transport_fees": [{
+        "transport_fee": 10         //运费
+    }],
+    "registered_fee": 5,            //挂号费
+    "free_ship": {
+        "fee_quantity":1.5,         //1.5KG以上包邮
+        "fee_status":true           //如果不包邮，状态为false，fee_quantity为空
+        },
+    "expected_delivery": "1~2"      //预计送达时间
+    }
+    ```
+### 普快和特快
+    ```bash
+    {
+    "type": "Ordinary_Express",                 //普快，特快（express）
+    "country": ["china","America"],
+    "transport_fees": [{
+        "transport_default_quantity":"0~4.9",    //默认在0到4.9KG
+        "transport_default_fee":10,              //默认在0到4.9KG，10美刀
+        "transport_add_quantity":2,              //每增加2KG
+        "transport_add_fee":5              //每增加2KG加5美刀                   
+    },{
+        "transport_default_quantity":"4.9~20"    //默认在4.9到20KG
+        "transport_default_fee":10 ,             //默认在4.9到20KG，30美刀
+        "transport_add_quantity":2,              //每增加2KG
+        "transport_add_fee":5              //每增加2KG加5美刀                   
+    }],
+    "registered_fee": 5,            //挂号费
+    "free_ship": {
+        "fee_quantity":1.5,         //1.5KG以上包邮
+        "fee_status":true           //如果不包邮，状态为false，fee_quantity为空
+        },
+    "expected_delivery": "1~2"      //预计送达时间
+    }
+    ```
+
+## 添加成功
+```bash
+{
+  "succeed": true,
+  "msg": "add success"
+}
+```
+
+## 添加失败
+```bash
+{
+  "succeed": false,
+  "msg": "internal error"
+}
+```
+
+
+##  获取运费模板接口
+    * Method:`GET`
+### 获取成功
+```bash
+{
+  "succeed": true,
+  "msg": {
+    "templates": [
+      {
+        "_id": "587b5b5ad757b164109e1965",
+        "type": "Parcel",
+        "registered_fee": 5,
+        "expected_delivery": "1~2",
+        "__v": 0,
+        "free_ship": {
+          "fee_quantity": 1.5,
+          "fee_status": true
+        },
+        "transport_fees": [
+          {
+            "transport_fee": 10,
+            "_id": "587b5b5ad757b164109e1966"
+          }
+        ],
+        "country": [
+          "china",
+          "America"
+        ]
+      },
+      {
+        "_id": "587b5c01d757b164109e1967",
+        "type": "Ordinary_Express",
+        "registered_fee": 5,
+        "expected_delivery": "1~2",
+        "__v": 0,
+        "free_ship": {
+          "fee_quantity": 1.5,
+          "fee_status": true
+        },
+        "transport_fees": [
+          {
+            "transport_default_quantity": "0~4.9",
+            "transport_default_fee": 10,
+            "transport_add_quantity": 2,
+            "transport_add_fee": 5,
+            "_id": "587b5c01d757b164109e1969"
+          },
+          {
+            "transport_default_quantity": "4.9~20",
+            "transport_default_fee": 10,
+            "transport_add_quantity": 2,
+            "transport_add_fee": 5,
+            "_id": "587b5c01d757b164109e1968"
+          }
+        ],
+        "country": [
+          "china",
+          "America"
+        ]
+      }
+    ]
+  }
+}
+```
+
+### 获取失败
+```bash
+{
+  "succeed": false,
+  "msg": "internal error"
+}
+```
