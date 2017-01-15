@@ -8,7 +8,7 @@
 - [保存为新增类目接口](#保存为新增类目接口)
 - [上传产品页面接口](#点击上传产品页面上部导航栏接口)
 - [修改产品增量价格](#修改产品增量价格)
-
+- [运费模板国家接口](#运费模板国家接口)
 
 ## 前台轮播api
 调用方式:
@@ -501,3 +501,106 @@ Internal Server Error
   "msg": "internal error"
 }
 ```
+
+## 运费模板国家接口
+## 运费模板国家接口
+
+ Options:
+
+  - `请求路径` : '/admin/country'
+  - `请求方法`  : GET
+  - `请求参数`  type /status
+  - `状态` status（true）代表已经被添加，false代表未被添加过
+  - `请求类型` （小包:parcel 普快：ordinary 特快：express）
+
+EM：
+-   `GET` {{local}}:3000/admin/country?type=express&status=true
+```bash
+{
+  "succeed": true,
+  "msg": [
+    {
+      "_id": "587bacac1344177a6fd45668",
+      "country_en_name": "Macau",
+      "country_area": "1",
+      "country_code": "MO",
+      "country_status": true
+    },
+    {
+      "_id": "587bacac1344177a6fd45667",
+      "country_en_name": "Brunei",
+      "country_area": "2",
+      "country_code": "BN",
+      "country_status": true
+    },
+    {
+      "_id": "587bacac1344177a6fd45666",
+      "country_en_name": "Malaysia",
+      "country_area": "",
+      "country_status": true,
+      "country_code": "MY"
+    }
+  ]
+}
+```
+-   `GET` {{local}}:3000/admin/country?type=express（status默认返回为false）
+```bash
+{
+  "succeed": true,
+  "msg": [
+    {
+      "_id": "587bacac1344177a6fd45665",
+      "country_en_name": "Philippines",
+      "country_area": "",
+      "country_status": false,
+      "country_code": "PH"
+    },
+    {
+      "_id": "587bacac1344177a6fd45664",
+      "country_en_name": "Singapore",
+      "country_area": "",
+      "country_status": false,
+      "country_code": "SG"
+    }
+    ········
+]
+```
+获取失败
+```bash
+{
+  "succeed": false,
+  "msg": "internal error"
+}
+```
+
+Options:
+
+  - `请求路径` : '/admin/country'
+  - `请求方法`  : PUT
+  - `请求参数`  type /code
+  - `请求类型` （小包:parcel 普快：ordinary 特快：express）
+  - `请求体` {"type":"express","code":["MO","BN","MY"]}
+EM:
+ -   `PUT` {{local}}:3000/admin/country
+Body
+ ```bash
+{
+	"type":"express",
+	"code":["MO","BN","MY"]
+}
+```
+修改成功
+```bash
+{
+  "succeed": true,
+  "msg": "ok"
+}
+```
+修改失败
+```bash
+{
+  "succeed": false,
+  "msg": "internal error"
+}
+```
+
