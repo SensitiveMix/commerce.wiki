@@ -412,7 +412,7 @@ Internal Server Error
     }
     ```
 
-## 添加成功
+*  添加成功
 ```bash
 {
   "succeed": true,
@@ -420,7 +420,7 @@ Internal Server Error
 }
 ```
 
-## 添加失败
+*  添加失败
 ```bash
 {
   "succeed": false,
@@ -431,7 +431,7 @@ Internal Server Error
 
 ##  获取运费模板接口
     * Method:`GET`
-### 获取成功
+*  获取成功
 ```bash
 {
   "succeed": true,
@@ -494,7 +494,7 @@ Internal Server Error
 }
 ```
 
-### 获取失败
+* 获取失败
 ```bash
 {
   "succeed": false,
