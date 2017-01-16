@@ -10,14 +10,14 @@
 小包请求参数(Body)：
 ```bash
 {
-    "country_name":["china","jack","test"],
-    "registered_fee" : 5,
-    "expected_delivery" : "1~2",
-    "free_ship" : {
-        "fee_quantity" : 1.5,
-        "fee_status" : true
+    "country_name":["china","jack","test"],   //国家可以传code
+    "registered_fee" : 5,                     //挂号费
+    "expected_delivery" : "1~2",              //期望运达时间
+    "free_ship" : {                           
+        "fee_quantity" : 1.5,                 //1.5以上包邮
+        "fee_status" : true                   //是否包邮，否（fee_quantity为空）
     },
-    "transport_fees" : [ 
+    "transport_fees" : [                      //运费
         {
             "transport_fee" : 10
         }
@@ -35,10 +35,10 @@
         "fee_status" : true
     },
      "transport_fees": [{
-        "transport_default_quantity":"0~4.9",    
-        "transport_default_fee":10,              
-        "transport_add_quantity":2,              
-        "transport_add_fee":5                               
+        "transport_default_quantity":"0~4.9",         //0~4.9KG之间
+        "transport_default_fee":10,                   //运费10
+        "transport_add_quantity":2,                   //每增加2
+        "transport_add_fee":5                         //增加5      
     },{
         "transport_default_quantity":"4.9~20",   
         "transport_default_fee":10,             
@@ -117,11 +117,11 @@ EM:
   "msg": [
     {
       "_id": "587c97fb69c2f92b9bccd615",
-      "type": "Parsel",
-      "discount": 10,
-      "fuel_cost": 20,
+      "type": "Parsel",                     //类型
+      "discount": 10,                       //打折
+      "fuel_cost": 20,                      //燃油费
       "__v": 0,
-      "country": [
+      "country": [                          //所有的国家详情
         {
           "_id": "587c9bd6c59b0a37ca23f766",
           "registered_fee": 5,
@@ -169,7 +169,7 @@ EM:
   - `请求类型` （小包:parcel 普快：ordinary 特快：express）
 
 EM：
--   `GET` {{local}}:3000/admin/country?type=express&status=true
+-   `GET` {{local}}:3000/admin/country?type=express&status=true  //获取类型为特快，已经被添加过的国家
 ```bash
 {
   "succeed": true,
@@ -206,7 +206,7 @@ EM：
   }
 }
 ```
--   `GET` {{local}}:3000/admin/country?type=express（status默认返回为false）
+-   `GET` {{local}}:3000/admin/country?type=express（status默认返回为false） //获取类型为特快，没有被添加过的国家
 ```bash
 {
   "succeed": true,
@@ -236,6 +236,7 @@ EM：
 }
 ```
 
+### 更新国家的状态
 Options:
 
   - `请求路径` : /admin/country
@@ -250,8 +251,8 @@ EM:
 Body
  ```bash
 {
-	"type":"express",
-	"code":["MO","BN","MY"]
+	"type":"express",             //类型为特快
+	"code":["MO","BN","MY"]       //添加的国家
 }
 
 ```
