@@ -177,37 +177,29 @@ EM：
 ```bash
 {
   "succeed": true,
-  "msg": {
-    "templates": [
-      {
-        "_id": "587c898084b844fe9c015a44",
-        "type": "Parcel",
-        "discount": 10,
-        "fuel_cost": 100,
-        "__v": 0,
-        "country": [
-          {
-            "registered_fee": 5,
-            "expected_delivery": "1~2",
-            "_id": "587c89a284b844fe9c015a4c",
-            "free_ship": {
-              "fee_quantity": 1.5,
-              "fee_status": true
-            },
-            "transport_fees": [
-              {
-                "transport_fee": 10,
-                "_id": "587c89a284b844fe9c015a4d"
-              }
-            ],
-            "country_name": [
-              "china"
-            ]
-          }
-        ]
-      }
-    ]
-  }
+  "msg": [
+    {
+      "_id": "587bacac1344177a6fd45668",
+      "country_en_name": "Macau",
+      "country_area": "1",
+      "country_code": "MO",
+      "country_status": true
+    },
+    {
+      "_id": "587bacac1344177a6fd45667",
+      "country_en_name": "Brunei",
+      "country_area": "2",
+      "country_code": "BN",
+      "country_status": true
+    },
+    {
+      "_id": "587bacac1344177a6fd45666",
+      "country_en_name": "Malaysia",
+      "country_area": "",
+      "country_status": true,
+      "country_code": "MY"
+    }
+  ]
 }
 ```
 -   `GET` {{local}}:3000/admin/country?type=express（status默认返回为false） //获取类型为特快，没有被添加过的国家
