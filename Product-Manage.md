@@ -25,8 +25,8 @@
 | product_id  | 产品编号  |
 | update_time_start  |  产品更新开始时间 |
 | update_time_end  |  产品更新开始时间 |
-| outline_time_start  | 产品上架时间 |
-| outline_time_end  | 产品下架时间 |
+| outline_time_start  | 产品上架开始时间 |
+| outline_time_end  | 产品下架结束时间 |
 | online_time_start  | 产品上架开始时间  |
 | online_time_end  | 产品上架接受时间  |
 | expiration_time  | 产品过期时间  |
