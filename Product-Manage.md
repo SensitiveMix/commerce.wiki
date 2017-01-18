@@ -13,31 +13,44 @@
 
 产品请求参数
 
-  | 请求参数  | 值（value）  |
-  |---|---|
-  | status  | 产品状态  |
-  | operator  |  产品归属 |
-  | product_title  |  产品标题 |
-  | product_id  | 产品编号  |
-  | update_time_start  |  产品更新开始时间 |
-  | update_time_end  |  产品更新开始时间 |
-  | outline_time_start  | 产品上架时间 |
-  | outline_time_end  | 产品下架时间 |
-  | online_time_start  | 产品上架开始时间  |
-  | online_time_end  | 产品上架接受时间  |
-  | expiration_time  | 产品过期时间  |
+
+
+
+
+| 请求参数  | 值（value）  |
+|---|---|
+| status  | 产品状态  |
+| operator  |  产品归属 |
+| product_title  |  产品标题 |
+| product_id  | 产品编号  |
+| update_time_start  |  产品更新开始时间 |
+| update_time_end  |  产品更新开始时间 |
+| outline_time_start  | 产品上架时间 |
+| outline_time_end  | 产品下架时间 |
+| online_time_start  | 产品上架开始时间  |
+| online_time_end  | 产品上架接受时间  |
+| expiration_time  | 产品过期时间  |
+
+
+
 
 产品状态列表
 
-  | 状态（status）  | 值（value）  |
-  |---|---|
-  | pending  | 产品待审核  |
-  | reject  |  审核未通过 |
-  | online  |  上线产品 |
-  | outline  | 下线产品  |
+
+
+
+
+| 状态（status）  | 值（value）  |
+|---        |---         |
+|  pending  |  产品待审核  |
+|  reject  |   审核未通过 |
+|  online  |   上线产品 |
+|  outline  |  下线产品  |
 
 
 EM:
+
+
 
 | 获取  | 请求  |
 |---|---|
