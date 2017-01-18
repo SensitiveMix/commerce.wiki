@@ -65,7 +65,7 @@
 - 添加失败
 ```bash
 {
-  "succeed": true,
+  "succeed": false,
   "msg":"internal error"
 }
 ```
