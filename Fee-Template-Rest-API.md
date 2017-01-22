@@ -74,7 +74,7 @@
 ### 保存运费模板(小包,普快，特快)
  Options:
 
-  - `请求路径` : /admin/fee-template
+  - `请求路径` : /admin/fee-express
   - `请求方法`  : POST
   - `请求参数体`
 EM:
